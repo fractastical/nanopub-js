@@ -1,4 +1,4 @@
-/** A single quad (triple plus named graph) in the internal nanopub-js representation. */
+/** A single quad (triple plus named graph) in the internal nanopub-ts representation. */
 export interface NpTriple {
   /** URI string (no angle brackets), blank node id (`_:foo`), or quoted literal. */
   subject: string;
