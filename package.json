@@ -1,5 +1,5 @@
 {
-  "name": "nanopub-js",
+  "name": "nanopub-ts",
   "version": "0.1.0",
   "description": "Pure TypeScript/Node.js implementation of the nanopublication trusty URI (RA) algorithm and RSA-SHA256 signing. Generates standards-compliant, cryptographically sealed nanopubs ready for submission to the nanopub network.",
   "keywords": [
@@ -18,11 +18,11 @@
   "author": "Joshua Dietz",
   "repository": {
     "type": "git",
-    "url": "https://github.com/fractastical/nanopub-js.git"
+    "url": "https://github.com/fractastical/nanopub-ts.git"
   },
-  "homepage": "https://github.com/fractastical/nanopub-js#readme",
+  "homepage": "https://github.com/fractastical/nanopub-ts#readme",
   "bugs": {
-    "url": "https://github.com/fractastical/nanopub-js/issues"
+    "url": "https://github.com/fractastical/nanopub-ts/issues"
   },
   "type": "module",
   "main": "./dist/index.js",
