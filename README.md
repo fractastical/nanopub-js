@@ -1,4 +1,4 @@
-# nanopub-js
+# nanopub-ts
 
 Pure TypeScript / Node.js implementation of the [nanopublication](https://nanopub.net) **trusty URI (RA) algorithm** and **RSA-SHA256 signing**.
 
@@ -9,7 +9,7 @@ The hash and signing algorithm is a faithful port of [`RdfHasher.java`](https://
 ## Install
 
 ```bash
-npm install nanopub-js
+npm install nanopub-ts
 ```
 
 Requires Node.js ≥ 18 (uses the built-in `node:crypto` and global `fetch`).
@@ -24,7 +24,7 @@ import {
   publishNanopub,
   RDFS,
   PROV,
-} from "nanopub-js";
+} from "nanopub-ts";
 
 const keyPair = generateKeyPair();           // RSA-2048
 
@@ -53,7 +53,7 @@ await publishNanopub(np.trig, true);      // POST to the test registry
 Bring your own storage backend by implementing `KeyStore`:
 
 ```ts
-import { KeyStore, getOrCreateKeyPair, NpKeyPair } from "nanopub-js";
+import { KeyStore, getOrCreateKeyPair, NpKeyPair } from "nanopub-ts";
 
 class FileKeyStore implements KeyStore {
   constructor(private path: string) {}
