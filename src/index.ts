@@ -1,10 +1,10 @@
-// nanopub-js — pure TypeScript/Node.js implementation of the nanopublication
+// nanopub-ts — pure TypeScript/Node.js implementation of the nanopublication
 // trusty URI (RA) algorithm and RSA-SHA256 signing.
 //
 // Quick-start:
 //
 //   import { generateKeyPair, newNanopubScaffold, signNanopub, publishNanopub,
-//            RDF, RDFS } from "nanopub-js";
+//            RDF, RDFS } from "nanopub-ts";
 //
 //   const kp = generateKeyPair();
 //   const s  = newNanopubScaffold();
